@@ -15,7 +15,6 @@ final class ServicoMensagem implements Runnable {
 
     @Override
     public void run() {
-        // A lista fornece um iterador sobre uma cópia estável, sem travar a lista durante o envio.
         for (Participante participante : participantes) {
             participante.enviar(mensagem);
         }
