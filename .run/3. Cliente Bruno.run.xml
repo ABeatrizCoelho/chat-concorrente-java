@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="3. Cliente Bruno" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="chat.Cliente" />
+    <option name="PROGRAM_PARAMETERS" value="127.0.0.1 Bruno" />
+    <module name="chat" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="1. Servidor" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="chat.Servidor" />
+    <option name="VM_PARAMETERS" value="-Dchat.log=FINE" />
+    <module name="chat" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
