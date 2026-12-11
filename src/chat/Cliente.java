@@ -84,7 +84,6 @@ public final class Cliente {
             socket.setSoTimeout(0);
             LOGGER.info("Conectado a " + servidor + " como (" + apelido + ")");
 
-            // A rede usa threads próprias. A janela existe e é atualizada na thread do Swing.
             FutureTask<Cliente> abrirJanela = new FutureTask<>(() -> new Cliente(servidor, apelido));
             SwingUtilities.invokeLater(abrirJanela);
             Cliente cliente = abrirJanela.get();
