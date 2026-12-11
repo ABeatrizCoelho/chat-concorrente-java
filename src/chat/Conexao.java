@@ -14,7 +14,6 @@ final class Conexao {
     private final ObjectOutputStream saida;
 
     Conexao(Socket socket) throws IOException {
-        // Os dois lados enviam o cabeçalho antes de esperar pelo cabeçalho remoto.
         saida = new ObjectOutputStream(socket.getOutputStream());
         saida.flush();
         entrada = new ObjectInputStream(socket.getInputStream());
@@ -35,7 +34,6 @@ final class Conexao {
     }
 
     void enviar(Mensagem mensagem) throws IOException {
-        // Limpa as referências mantidas pelo stream durante uma conversa longa.
         saida.reset();
         saida.writeObject(mensagem);
         saida.flush();
